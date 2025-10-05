@@ -1,0 +1,15 @@
+div h1{
+        font-family: "Anton", sans-serif;
+        font-weight: 700;
+        font-size: 70px;
+}
+*{
+    padding: 20px;
+}
+button{
+    background: blue !important;
+    padding: 30px 80px !important;
+}
+button:hover{
+    background-color: green !important;
+}
